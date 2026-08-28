@@ -1,329 +1,356 @@
-# 📱 Teilen IT – Android Application
+\# 📱 Teilen IT
 
-**Teilen IT** is an Android application designed to provide students with a centralized platform for accessing and sharing educational resources such as **books, notes, projects, tutorials, and technical learning materials**.
 
-The application provides user authentication, content browsing, file uploading/downloading, user profiles, feedback, and support features.
 
----
+\*\*Teilen IT\*\* is an Android application designed to provide students with a centralized platform for accessing and sharing academic resources such as notes, books, projects, tutorials, and other educational materials.
 
-## 🚀 Features
 
-* 🔐 **User Authentication**
 
-  * User registration
-  * Login
-  * Forgot password
-  * Password reset
+The application also provides features for uploading resources, user account management, support, help, and application settings.
 
-* 📚 **Educational Resources**
 
-  * Browse books
-  * Access notes
-  * View projects
-  * Explore technical content
 
-* 📤 **File Upload**
+\---
 
-  * Upload educational resources
-  * Share files with other users
 
-* 📥 **File Download**
 
-  * Browse available resources
-  * Download files
+\## ✨ Features
 
-* 👤 **User Profile**
 
-  * View user information
-  * Manage profile
 
-* 💬 **Feedback & Support**
+\* 🔐 User Login \& Registration
 
-  * Submit feedback
-  * Contact support
+\* 🔑 Forgot \& Reset Password
 
-* ℹ️ **Information Sections**
+\* 🏠 User Dashboard
 
-  * About Us
-  * Developers
-  * Overview
-  * Help
-  * Terms & Conditions
+\* 📚 Access Educational Resources
 
-* 🎨 **User-Friendly Interface**
+\* 📝 Notes and Study Materials
 
-  * Material-style Android UI
-  * Custom layouts and icons
-  * Responsive layouts for different screen sizes
+\* 📂 Project Resources
 
----
+\* 📤 Upload Files
 
-## 🛠️ Technologies Used
+\* 📥 Download Resources
 
-| Technology         | Purpose                           |
-| ------------------ | --------------------------------- |
-| **Java**           | Application development           |
-| **Kotlin**         | Application development           |
-| **XML**            | UI layouts                        |
-| **Android Studio** | Development environment           |
-| **Firebase**       | Backend services / authentication |
-| **Gradle**         | Build automation                  |
-| **Git & GitHub**   | Version control                   |
+\* 👤 User Profile
 
----
+\* ⚙️ Application Settings
 
-## 🏗️ Project Structure
+\* 🆘 Support Section
+
+\* ❓ Help Section
+
+\* 📋 Terms \& Conditions
+
+\* 👨‍💻 Developers Information
+
+
+
+\---
+
+
+
+\## 📱 App Screenshots
+
+
+
+\### 🏠 Home Page
+
+
+
+<img src="screenshots/home-page.jpeg" width="250">
+
+
+
+\### 📤 Upload Page
+
+
+
+<img src="screenshots/upload-page.jpeg" width="250">
+
+
+
+\### 📁 Upload Page - File Selection
+
+
+
+<img src="screenshots/upload-page-2.jpeg" width="250">
+
+
+
+\### ⚙️ Settings
+
+
+
+<img src="screenshots/settings-page.jpeg" width="250">
+
+
+
+\### 🆘 Support
+
+
+
+<img src="screenshots/support-page.jpeg" width="250">
+
+
+
+\### ❓ Help
+
+
+
+<img src="screenshots/help-page.jpeg" width="250">
+
+
+
+\### 🔰 Application Logo
+
+
+
+<img src="screenshots/logo.jpeg" width="250">
+
+
+
+\---
+
+
+
+\## 🛠️ Technologies Used
+
+
+
+\* \*\*Java\*\*
+
+\* \*\*Kotlin\*\*
+
+\* \*\*Android SDK\*\*
+
+\* \*\*XML\*\*
+
+\* \*\*Firebase\*\*
+
+\* \*\*Gradle\*\*
+
+\* \*\*Android Studio\*\*
+
+
+
+\---
+
+
+
+\## 🏗️ Project Structure
+
+
 
 ```text
+
 TeilenIT/
+
 │
+
 ├── app/
+
 │   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/
-│   │   │   │   └── com/teilenit/teilenit/
-│   │   │   │       ├── MainActivity.java
-│   │   │   │       ├── DashboardActivity.java
-│   │   │   │       ├── DownloadActivity.java
-│   │   │   │       ├── UploadFragment.java
-│   │   │   │       ├── HomeFragment.java
-│   │   │   │       ├── SettingsFragment.java
-│   │   │   │       └── ...
-│   │   │   │
-│   │   │   ├── res/
-│   │   │   │   ├── drawable/
-│   │   │   │   ├── layout/
-│   │   │   │   ├── menu/
-│   │   │   │   ├── mipmap/
-│   │   │   │   ├── values/
-│   │   │   │   └── xml/
-│   │   │   │
-│   │   │   └── AndroidManifest.xml
-│   │   │
-│   │   └── test/
+
+│   │   └── main/
+
+│   │       ├── java/
+
+│   │       ├── res/
+
+│   │       └── AndroidManifest.xml
+
 │   │
+
 │   ├── build.gradle
-│   └── proguard-rules.pro
+
+│   └── google-services.json
+
 │
+
 ├── gradle/
+
+├── screenshots/
+
 ├── build.gradle
+
 ├── gradle.properties
-├── settings.gradle
+
 ├── gradlew
+
 ├── gradlew.bat
-└── .gitignore
+
+├── settings.gradle
+
+└── README.md
+
 ```
 
----
 
-## 🔑 Main Application Flow
 
-```text
-Splash Screen
-      ↓
-   Login
-      ↓
-   Sign Up
-      ↓
-  Dashboard
-      ↓
- ┌────┼───────────────┐
- ↓    ↓       ↓       ↓
-Books Notes Projects Profile
- ↓    ↓       ↓
-      Resources
-          ↓
-    Download / Upload
-```
+\---
 
----
 
-## 📱 Application Modules
 
-### 🔐 Authentication
+\##  How to Run the Project
 
-Users can create an account and securely access the application through the login system.
 
-The application also provides:
 
-* Sign Up
-* Login
-* Forgot Password
-* Reset Password
+\### 1. Clone the repository
 
-### 📚 Books & Notes
 
-Students can browse educational resources and access relevant study materials.
-
-### 💻 Projects
-
-The application provides a section for sharing and accessing academic projects.
-
-### 📤 Upload
-
-Users can upload educational files and share resources through the platform.
-
-### 📥 Download
-
-Users can browse available files and download resources for offline use.
-
-### 👤 Profile
-
-Users can view and manage their profile information.
-
-### ⚙️ Settings
-
-The settings section provides application-related options and user controls.
-
----
-
-## ⚙️ How to Run the Project
-
-### 1. Clone the repository
 
 ```bash
+
 git clone https://github.com/Ashitsarkar/TeilenIT.git
+
 ```
 
-### 2. Open in Android Studio
 
-Open the cloned project in **Android Studio**.
 
-### 3. Sync Gradle
+\### 2. Open the project
+
+
+
+Open the cloned project in \*\*Android Studio\*\*.
+
+
+
+\### 3. Sync Gradle
+
+
 
 Allow Android Studio to download and configure the required Gradle dependencies.
 
-### 4. Configure Firebase
 
-This project uses Firebase services.
 
-If `google-services.json` is not available in your local project, create/configure the corresponding Firebase Android application and place the downloaded file inside:
+\### 4. Connect an Android device or start an emulator
+
+
+
+Enable \*\*USB Debugging\*\* on an Android device or use an Android Emulator.
+
+
+
+\### 5. Run the application
+
+
+
+Click the \*\*Run ▶\*\* button in Android Studio.
+
+
+
+\---
+
+
+
+\## 📦 Build APK
+
+
+
+From the project root, you can build the debug APK using:
+
+
+
+```bash
+
+gradlew assembleDebug
+
+```
+
+
+
+The generated APK will normally be located under:
+
+
 
 ```text
+
+app/build/outputs/apk/debug/
+
+```
+
+
+
+\---
+
+
+
+\## 🔥 Firebase
+
+
+
+The application uses Firebase services for backend-related functionality.
+
+
+
+The Firebase configuration file is:
+
+
+
+```text
+
 app/google-services.json
+
 ```
 
-### 5. Build the project
 
-From Android Studio:
 
-```text
-Build → Make Project
-```
+> ⚠️ If you fork or clone this project for your own Firebase project, configure the Firebase Android application and use the appropriate `google-services.json`.
 
-### 6. Run the application
 
-Connect an Android device or start an Android Emulator and press:
 
-```text
-Run ▶
-```
+\---
 
----
 
-## 📋 Requirements
 
-Before running the project, make sure you have:
+\## 🎯 Purpose of the Project
 
-* Android Studio
-* Android SDK
-* JDK
-* Gradle support
-* Android device or emulator
-* Firebase configuration
 
----
 
-## 🔒 Firebase Configuration
+The main purpose of Teilen IT is to create a centralized academic resource-sharing platform where students can easily:
 
-The application uses Firebase for backend functionality such as authentication and other cloud services.
 
-For security and deployment purposes, Firebase configuration and backend security rules should be reviewed before using the application in production.
 
----
+\* Find learning materials
 
-## 🧪 Testing
+\* Access notes and books
 
-The project includes Android instrumentation tests and unit tests:
+\* Share projects
 
-```text
-app/src/androidTest/
-app/src/test/
-```
+\* Upload resources
 
-Tests can be executed from Android Studio or using Gradle.
+\* Download educational files
 
----
+\* Manage their profiles
 
-## 🎯 Purpose of the Project
+\* Get application support
 
-The main goal of **Teilen IT** is to create a centralized educational platform where students can:
 
-* Access learning materials
-* Share notes
-* Share academic projects
-* Download useful resources
-* Upload educational files
-* Communicate feedback
-* Access technical learning content
 
----
+\---
 
-## 👨‍💻 Development
 
-**Teilen IT** was developed as an Android application using a combination of **Java, Kotlin, XML, Firebase, and Android development tools**.
 
-The project demonstrates practical knowledge of:
+\## 👨‍💻 Developers
 
-* Android application development
-* Activity & Fragment architecture
-* UI development with XML
-* Firebase integration
-* File upload/download functionality
-* Authentication
-* RecyclerView-based interfaces
-* Resource management
-* Gradle-based Android builds
-* Git and GitHub
 
----
 
-## 📂 Repository
+Developed as an Android application project by the Teilen IT development team.
 
-**GitHub Repository:**
 
-https://github.com/Ashitsarkar/TeilenIT
 
----
+\---
 
-## 📌 Future Improvements
 
-Possible future improvements include:
 
-* Push notifications
-* Advanced search and filtering
-* Improved file management
-* Admin dashboard
-* Resource categorization
-* Cloud storage optimization
-* Improved security rules
-* In-app messaging
-* Dark/light theme improvements
+\## 📄 License
 
----
 
-## ⭐ Project Status
 
-**Status:** Completed ✅
+This project is intended for educational and portfolio purposes.
 
-The project is maintained as an Android application and can be extended with additional educational and collaboration features.
 
----
 
-## 📄 License
-
-This project is available for educational and portfolio purposes.
-
----
-
-### ⭐ If you find this project useful, consider giving the repository a star!
