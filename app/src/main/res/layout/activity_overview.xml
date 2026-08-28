@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#00FF00"
+        android:elevation="4dp"
+        android:theme="@style/ThemeOverlay.AppCompat.ActionBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Overview" />
+
+    <!-- Content Layout -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="0dp">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/header_style"
+                android:backgroundTint="@color/green"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:padding="5dp"
+                    android:text="Overview"
+                    android:textColor="#FFFFFF"
+                    android:textSize="32sp"
+                    android:fontFamily="sans-serif-medium" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:padding="10dp"
+                    android:text="Welcome to our website! We are excited to have you here. Let us tell you about the uses of the menu bar you'll find on our site:"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:fontFamily="sans-serif" />
+            </LinearLayout>
+
+            <!-- Menu Items -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <!-- Homepage -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Homepage"
+                    android:textSize="20sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:padding="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Welcome to our website! At Teilen IT, we are passionate about sharing knowledge and fostering creativity. Our platform offers a diverse range of projects, notes, and books uploaded by our talented community of users. Explore coding projects, study notes, and digital books on various subjects. Share your creations and expertise with others by uploading your coding projects and educational materials. Get to know our developers and learn how they come up with innovative ideas. We value your feedback, so feel free to share your thoughts with us. Enhance your experience with our Android and iOS app versions. Thank you for visiting us and happy exploring!"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif"
+                    android:padding="10dp" />
+
+                <!-- Contents -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Contents"
+                    android:textSize="20sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:padding="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The Contents menu provides easy access to various sections on our website. You'll find the following sections under this menu:"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif"
+                    android:padding="10dp" />
+
+                <!-- Upload -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Upload"
+                    android:textSize="20sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:padding="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The Upload menu enables you to share your knowledge and creations with the community. Here's what you can upload:"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif"
+                    android:padding="10dp" />
+
+                <!-- Developers -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Developers"
+                    android:textSize="20sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:padding="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The About menu provides insights into our developers and their work. Learn more about the minds behind this platform:"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif"
+                    android:padding="10dp" />
+
+                <!-- Feedback -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Feedback"
+                    android:textSize="20sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:padding="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="We value your opinion! The Feedback menu is your platform to provide us with comments and suggestions about our website and concepts. We greatly appreciate your input, as it helps us improve and better serve our users."
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif"
+                    android:padding="10dp" />
+
+                <!-- Download -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Download"
+                    android:textSize="20sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:padding="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="To enhance your experience further, we offer Android and iOS app versions. Download them from the Download menu and enjoy seamless access to our platform on your mobile devices."
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif"
+                    android:padding="10dp" />
+
+                <!-- Account -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Account"
+                    android:textSize="20sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:padding="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The provided files offer essential functionalities for a secure user authentication and account management system. Login serves as the user login page with robust authentication mechanisms, including account lockout after multiple failed attempts. After successful login, users are redirected to the homepage. figureut ensures secure user figureut and clears session data and Remember Me cookies. Reset password allows users to set a new password, and Recovery provides a form for initiating password recovery through the email. Signup facilitates user registration with secure password validation. The system ensures data integrity and confidentiality while offering a seamless user experience for login, registration, and account management."
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif"
+                    android:padding="10dp" />
+
+                <!-- Conclusion -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Thank you for visiting our website. We hope you find it useful and enjoy your time exploring the content we have to offer. If you have any questions or need assistance, feel free to reach out to us."
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:fontFamily="sans-serif"
+                    android:padding="10dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

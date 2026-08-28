@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- First dot -->
+    <path
+        android:pathData="M12,6a2,2 0,1 1,-4 0a2,2 0,1 1,4 0"
+        android:fillColor="#000000"/>
+
+    <!-- Second dot -->
+    <path
+        android:pathData="M12,12a2,2 0,1 1,-4 0a2,2 0,1 1,4 0"
+        android:fillColor="#000000"
+        android:translationY="6dp"/>
+
+    <!-- Third dot -->
+    <path
+        android:pathData="M12,18a2,2 0,1 1,-4 0a2,2 0,1 1,4 0"
+        android:fillColor="#000000"
+        android:translationY="12dp"/>
+
+</vector>

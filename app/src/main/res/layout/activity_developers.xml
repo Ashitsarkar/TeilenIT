@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#00FF00"
+        android:elevation="4dp"
+        android:theme="@style/ThemeOverlay.AppCompat.ActionBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Team Members" />
+
+    <!-- Your existing content layout here -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/round_corner3"
+        android:backgroundTint="@color/white"
+        android:orientation="vertical"
+        android:padding="0dp">
+
+        <!-- Heading with Green Background and White Text -->
+
+        <!-- Team Contributions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/header_style"
+            android:backgroundTint="@color/green"
+            android:orientation="vertical">
+
+
+            <!-- Title TextView -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingTop="10dp"
+                android:text="Developers"
+                android:textColor="#FFFFFF"
+                android:textSize="32sp" />
+
+            <!-- Description TextView -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="Computer engineering education developers create Android apps, revolutionizing learning with user-friendly interfaces and interactive content for enhanced knowledge sharing."
+                android:textColor="#FFFFFF"
+                android:textSize="18sp" />
+
+            <!-- Horizontal LinearLayout for Buttons and Image -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <!-- Explore Projects Button -->
+                <Button
+                    android:id="@+id/exploreProjectsButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Explore Projects"
+                    android:layout_marginEnd="30dp"
+                    android:onClick="onExploreClick"/>
+
+                <!-- Clickable TextView -->
+                <Button
+                    android:id="@+id/myButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Click Me"
+                    android:layout_marginEnd="30dp"
+                    android:textSize="15dp"
+                    android:clickable="true"
+                    android:onClick="onTextClick"/>
+
+                <!-- Image with Content Description -->
+                <ImageView
+                    android:id="@+id/myImageView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_notification"
+                    android:layout_marginEnd="30dp"
+                    android:contentDescription="Information Icon"/>
+
+            </LinearLayout>
+
+            <!-- Divider Line -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@android:color/darker_gray"/>
+
+        </LinearLayout>
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Team and Contributions"
+            android:textSize="24sp"
+            android:textColor="@color/green"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Abhijit Dey's section -->
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:layout_margin="8dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center|fill"
+                android:src="@drawable/av_abhijit"
+                android:background="@drawable/overlay_background"
+                />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:orientation="vertical"
+                android:layout_gravity="right|top">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Abhijit Dey"
+                    android:textSize="24sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="App Developer"
+                    android:textSize="20sp"
+                    android:textColor="#000000"
+                    android:fontFamily="sans-serif"
+                    android:layout_marginTop="8dp"/>
+
+                <!-- Social Icons (Twitter, Facebook, Instagram, LinkedIn) -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_twitter"
+                        android:contentDescription="Twitter"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_facebook"
+                        android:contentDescription="Facebook"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_instagram"
+                        android:contentDescription="Instagram"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_linkedin"
+                        android:contentDescription="LinkedIn"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif"
+            android:padding="10dp"
+            android:text="He is a skilled frontend developer and designer, played a key role in crafting captivating home, help, settings, support, and menu pages. Proficient in XML and Java, he designed and implemented a responsive interface that exceeds user expectations. Blending technical prowess with design acumen, Abhijit ensures visually engaging layouts, leaving a lasting impression for an intuitive and striking user experience."
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <!-- Kanchan Singh's section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:layout_margin="8dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center|fill"
+                android:src="@drawable/av_kanchan"
+                android:background="@drawable/overlay_background"
+                />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:orientation="vertical"
+                android:layout_gravity="right|top">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kanchan Singh"
+                    android:textSize="24sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Full Satck Developer"
+                    android:textSize="20sp"
+                    android:textColor="#000000"
+                    android:fontFamily="sans-serif"
+                    android:layout_marginTop="8dp"/>
+
+                <!-- Social Icons (Twitter, Facebook, Instagram, LinkedIn) -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_twitter"
+                        android:contentDescription="Twitter"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_facebook"
+                        android:contentDescription="Facebook"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_instagram"
+                        android:contentDescription="Instagram"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_linkedin"
+                        android:contentDescription="LinkedIn"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="In the realm of full-stack development, Kanchan emerges as a standout developer, showcasing excellence in crafting the About Us, Overview, Developers, and Feedback screens. Beyond the frontend finesse, Kanchan takes charge of the server-side intricacies, overseeing the implementation of upload functionality and managing account-related features, including login and profile functionalities.\n\nArmed with a formidable command of SQL and Firebase, Kanchan establishes the backbone of robust backend technologies. The mastery of XML comes into play, ensuring the implementation of a secure, efficient, and visually appealing login functionality. Kanchan's meticulous approach to data management and seamless server-side integration collectively contribute to a user-friendly experience, marking a true prowess in the art of full-stack development."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Ashit Sarkar's section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:layout_margin="8dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center|fill"
+                android:src="@drawable/av_ashit"
+                android:background="@drawable/overlay_background"
+                />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:orientation="vertical"
+                android:layout_gravity="right|top">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ashit Sarkar"
+                    android:textSize="24sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="UI/UX Designer"
+                    android:textSize="20sp"
+                    android:textColor="#000000"
+                    android:fontFamily="sans-serif"
+                    android:layout_marginTop="8dp"/>
+
+                <!-- Social Icons (Twitter, Facebook, Instagram, LinkedIn) -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_twitter"
+                        android:contentDescription="Twitter"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_facebook"
+                        android:contentDescription="Facebook"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_instagram"
+                        android:contentDescription="Instagram"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_linkedin"
+                        android:contentDescription="LinkedIn"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Within the intricate tapestry of the application's design, Ashit stands as a creative force, shaping the client-side components for upload and account pages. With a harmonious blend of talent and expertise, Ashit specializes in the alchemy of XML and design principles, seamlessly translating abstract concepts into visually stunning applications. His profound mastery of these technologies empowers the meticulous crafting of user-friendly upload pages, where attention to detail and a passion for aesthetics converge to create an intuitive and straightforward upload process. This not only breathes vitality into the digital space but also ensures an immersive user experience."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000" />
+
+        <!-- Niloy Sarkar's section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:layout_margin="8dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center|fill"
+                android:src="@drawable/av_niloy"
+                android:background="@drawable/overlay_background"
+                />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:orientation="vertical"
+                android:layout_gravity="right|top">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Niloy Sarkar"
+                    android:textSize="24sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Content Creator"
+                    android:textSize="20sp"
+                    android:textColor="#000000"
+                    android:fontFamily="sans-serif"
+                    android:layout_marginTop="8dp"/>
+
+                <!-- Social Icons (Twitter, Facebook, Instagram, LinkedIn) -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_twitter"
+                        android:contentDescription="Twitter"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_facebook"
+                        android:contentDescription="Facebook"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_instagram"
+                        android:contentDescription="Instagram"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_linkedin"
+                        android:contentDescription="LinkedIn"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Niloy Sarkar is a talented person who excels in the fields of content creation, webpage redirection, and documentation. With a passion for crafting engaging and informative content, Niloy has made a significant impact in the digital realm."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000" />
+        <!-- Pankaj Pal's section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:layout_margin="8dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center|fill"
+                android:src="@drawable/av_ashit"
+                android:background="@drawable/overlay_background"
+                />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:orientation="vertical"
+                android:layout_gravity="right|top">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pankaj Pal"
+                    android:textSize="24sp"
+                    android:textColor="@color/green"
+                    android:fontFamily="sans-serif-medium"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"/>
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Content Page Developer"
+                    android:textSize="20sp"
+                    android:textColor="#000000"
+                    android:fontFamily="sans-serif"
+                    android:layout_marginTop="8dp"/>
+
+                <!-- Social Icons (Twitter, Facebook, Instagram, LinkedIn) -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_twitter"
+                        android:contentDescription="Twitter"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_facebook"
+                        android:contentDescription="Facebook"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_instagram"
+                        android:contentDescription="Instagram"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_linkedin"
+                        android:contentDescription="LinkedIn"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pankaj Pal is a dedicated and talented content page developer who has made significant contributions to the field of web development and content management. With a keen eye for detail and a passion for creating seamless user experiences, Pankaj has established himself as a valuable asset in our content redirection web page."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000" />
+
+        <!-- Collectively, skilled developers section -->
+
+        <!-- Project Highlights -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Collectively, skilled developers Abhijit, Kanchan, and Ashit contributed unique talents, creating a well-rounded website. Delivering captivating user experience, seamless functionality, and appealing design, their collaborative efforts make the application stand out, leaving a positive impression on users."
+            android:textColor="#000000"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Project Highlights"
+            android:textSize="24sp"
+            android:textColor="@color/green"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explore some of our noteworthy projects:"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000" />
+
+        <!-- Project A -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Project A: Created a sophisticated computer science educational platform."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Project B -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Project B: Crafted a mobile app for computer science educational platform."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Project C -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Project C: Developed an image processing application for seamless image modification."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Our Technical Stack -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Our Technical Stack"
+            android:textSize="24sp"
+            android:textColor="@color/green"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+
+        <!-- Frontend Technologies -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Frontend: XML, Java, Kotlin, C++"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Backend Technologies -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Backend: Firebase"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Databases -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Databases: Firebase Firestore"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Frameworks -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Frameworks: Android Jetpack, Retrofit, RxJava, Kotlin Coroutines, Firebase, Room Persistence Library"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Version Control -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Version Control: Git"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Our Development Process -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Our Development Process"
+            android:textSize="24sp"
+            android:textColor="@color/green"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+
+        <!-- Development Steps -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Idea Generation: Brainstorm ideas and define project objectives."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Design: Craft wireframes and mockups to outline the user interface."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Development: Write efficient, clean code aligned with the design."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Testing: Conduct rigorous tests for functionality, performance, and security."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Deployment: Launch projects on staging and production environments."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Maintenance: Continuously update and refine based on user feedback."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <!-- Our Future Roadmap -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Our Future Roadmap"
+            android:textSize="24sp"
+            android:textColor="@color/green"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+
+        <!-- Future Plans -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Introducing interactive features for heightened user engagement."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Exploring integration with emerging technologies like AI, AR, and VR."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Expanding to offer mobile app development services."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Collaborating with industry leaders for innovative solutions."
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"/>
+    </LinearLayout>
+</ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

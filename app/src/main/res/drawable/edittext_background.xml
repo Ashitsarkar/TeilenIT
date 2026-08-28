@@ -1,0 +1,12 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Add a solid color background -->
+    <solid android:color="#FFFFFF" /> <!-- Change the color as needed -->
+
+    <!-- Add rounded corners -->
+    <corners android:radius="8dp" /> <!-- Adjust the radius as needed -->
+
+    <!-- Add a border with a stroke color (optional) -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/green" /> <!-- Change the border color as needed -->
+</shape>

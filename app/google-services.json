@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "44116225856",
+    "project_id": "teilen-it-11a96",
+    "storage_bucket": "teilen-it-11a96.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44116225856:android:b41f70f5d00f25455314a5",
+        "android_client_info": {
+          "package_name": "com.teilenit.teilenit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJMmHHihtMI-hhJyr0RtcVnkU-na7KDPc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

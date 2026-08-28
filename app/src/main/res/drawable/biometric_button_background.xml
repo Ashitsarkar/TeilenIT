@@ -1,0 +1,7 @@
+<!-- res/drawable/button_background.xml -->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#2196F3" /> <!-- Background color for the Button -->
+    <corners android:radius="8dp" /> <!-- Rounded corners, adjust the radius as needed -->
+</shape>

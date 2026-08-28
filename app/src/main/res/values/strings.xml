@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Teilen IT</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+
+    <string name="about_us">About Us</string>
+    <string name="vision">Vision</string>
+    <string name="mission">Mission</string>
+    <string name="core_values">Core Values</string>
+    <string name="innovation">Innovation - Embracing creativity and staying at the forefront of technology.</string>
+    <string name="inclusivity">Inclusivity - Creating an environment where everyone can learn and grow.</string>
+    <string name="collaboration">Collaboration - Encouraging teamwork and cooperation among learners.</string>
+    <string name="continuous_learning">Continuous Learning - Promoting lifelong learning and skill development.</string>
+
+
+    !-- Feedback Form Header -->
+    <string name="feedback_header">Leave Your Feedback</string>
+
+    <!-- Feedback Form Sections -->
+    <string name="name_hint">Name</string>
+    <string name="email_hint">Email</string>
+    <string name="rating_bar">Rate Item</string>
+    <string name="rate_experience">Rate Your Experience</string>
+    <string name="rating_bar_label">Rate This Item</string>
+    <string name="rate_quality">Rate Tutorials Quality</string>
+    <string name="rating_overall_description">Rate Your Overall Experience</string>
+    <string name="rate_relevance">Rate Tutorials Relevance</string>
+    <string name="additional_feedback">Additional Feedback</string>
+    <string name="additional_feedback_hint">Write your additional feedback here</string>
+    <string name="feature_request">I have feature requests</string>
+    <string name="suggestions_improvement">Suggestions for Improvement</string>
+    <string name="suggestions_improvement_hint">Share your suggestions for improvement</string>
+
+    <!-- Difficulty Section -->
+    <string name="difficulty_question">Are you facing any difficulty?</string>
+    <string name="no_difficulty">No Difficulty</string>
+    <string name="some_difficulty">Some Difficulty</string>
+    <string name="significant_difficulty">Significant Difficulty</string>
+    <string name="explanation_hint">Provide details about the difficulty</string>
+
+    <!-- Submit Button -->
+    <string name="submit_button">Submit</string>
+
+    <string name="title_activity_biometric_login">BiometricLoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+
+    <!-- Biometric Login Activity -->
+    <string name="biometric_prompt_title">Unlock with Biometric</string>
+    <string name="biometric_prompt_cancel">Cancel</string>
+    <string name="biometric_authentication_failed_message">Biometric authentication failed. Try again or use PIN.</string>
+
+    <!-- PIN Creation Dialog -->
+    <string name="pin_creation_title">Create PIN</string>
+    <string name="pin_creation_save">Save</string>
+    <string name="pin_creation_cancel">Cancel</string>
+
+    <!-- PIN Messages -->
+    <string name="empty_pin_message">PIN cannot be empty. Please try again.</string>
+    <string name="pin_saved_message">PIN saved successfully</string>
+    <string name="title_activity_download">DownloadActivity</string>
+    <string-array name="file_options">
+        <item>Open</item>
+        <item>Delete</item>
+    </string-array>
+    <string name="default_notification_channel_id" translatable="false">default_channel_id</string>
+</resources>

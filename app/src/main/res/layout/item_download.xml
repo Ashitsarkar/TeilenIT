@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp">
+
+    <!-- Date Header TextView -->
+    <TextView
+        android:id="@+id/dateHeaderTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:textAppearance="?android:attr/textAppearanceListItemSmall"
+        android:textColor="@android:color/darker_gray"
+        android:textStyle="bold"/>
+
+    <!-- Separator View -->
+    <TextView
+        android:id="@+id/dateSeparator"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@id/dateHeaderTextView"
+        android:background="@android:color/darker_gray"
+        android:visibility="gone"/>
+
+    <!-- File Name TextView -->
+    <TextView
+        android:id="@+id/fileNameTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dateSeparator"
+        android:textAppearance="?android:attr/textAppearanceListItemSmall"
+        android:paddingEnd="8dp"/>
+
+    <!-- Options Button -->
+    <ImageButton
+        android:id="@+id/optionsButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@id/dateSeparator"
+        android:backgroundTint="@color/green"
+        android:src="@drawable/ic_dot"
+        android:text="Options"
+        android:visibility="visible"/>
+
+</RelativeLayout>

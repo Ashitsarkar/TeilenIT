@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:id="@+id/HelpFragment"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/black"
+    tools:context=".HelpFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/round_corner3"
+        android:backgroundTint="@color/white">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="@drawable/round_corner"
+            android:backgroundTint="@color/green"
+            android:padding="5dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@id/textView20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fontFamily="@font/allerta_stencil"
+                android:text="Help"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.047"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView19"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="39dp"
+                android:text="Help sections in Android apps \nserve several important \npurposes, enhancing the user \nexperience and ensuring that users \ncan make the most of the app."
+                android:textColor="@color/white"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView20"
+                app:layout_constraintVertical_bias="0" />
+
+            <ImageView
+                android:id="@+id/imageView11"
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:src="@drawable/help_page_img"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.833"
+                app:layout_constraintStart_toEndOf="@+id/textView19"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/header"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:columnCount="1"
+                android:rowCount="10"
+                android:elevation="8dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView1"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="0"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="How do I login to my account?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: To log in, click on the Loginbutton on the homepage. Enter your email and password, then click Login"
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:layout_margin="5dp"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:layout_margin="5dp"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView2"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="1"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="I forgot my password. How can I \nreset it?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: If you forgot your password, click on the Forgot Password link on the login page. Follow the instructions sent to your email to reset your password."
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView3"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="2"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="How can I upload books, notes \nor projects?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: Visit the Upload page and click on the appropriate upload option (e.g., books, notes, projects). Follow the steps to select and upload your files."
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView4"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="3"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="How do I search for specific \neducational content?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text=" Answer: You can use the search bar on the homepage to enter subjects name to find relevant educational materials.
+"
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView5"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="4"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="How can I contact customer \nsupport?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans5"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: You can reach our customer support team by visiting the Support page and submitting a support ticket. We will get back to you as soon as possible."
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView6"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="5"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="How can I provide feedback or \nreport issues?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans6"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: We value your feedback. You can use the Feedback page to provide suggestions, report issues, or request new features."
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon5"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon5"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView7"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="6"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="I forgot my password. How can \nI reset it?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans7"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: If you forgot your password, click on the Forgot Password link on the login page. Follow the instructions sent to your email to reset your password."
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon6"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon6"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView8"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="7"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="How can i view my uploaded \ncontent?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans8"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: Go to the home screen and click on the relevet content type which you uploaded through uploadpage "
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon7"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon7"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView9"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="8"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="How to update profile \ninformation?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans9"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: Go to settings and click on profile to view your info and for update"
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon8"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon8"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardView10"
+                    android:onClick="expand"
+                    android:layout_marginBottom="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="5dp"
+                    android:layout_column="0"
+                    android:layout_row="9"
+                    android:layout_gravity="fill"
+                    app:contentPadding="5dp"
+                    android:elevation="8dp"
+                    android:background="@drawable/round_corner"
+                    android:backgroundTint="@color/nav_color"
+
+                    >
+                    <LinearLayout
+                        android:id="@+id/layout10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="start"
+                        android:animateLayoutChanges="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-black"
+                            android:text="How to download projects, \nbooks, notes?"
+                            android:textAlignment="viewStart"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/ans10"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/arimo_bold"
+                            android:text="Answer: Open homepage and click on content which you want to download , after open the page chose the item to be downloaded and wait until its download."
+                            android:textColor="@color/green"
+                            android:textSize="15sp"
+                            android:textStyle="italic"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:layout_gravity="end"
+                        android:animateLayoutChanges="true">
+                        <ImageView
+                            android:id="@+id/expand_icon9"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/expand_icon"
+                            android:gravity="center"/>
+                        <ImageView
+                            android:id="@+id/collapse_icon9"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/collapse_icon"
+                            android:gravity="center"
+                            android:visibility="gone"/>
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+            </GridLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,14 @@
+<!-- res/drawable/rounded_button_background.xml -->
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Use a darker red color for the background -->
+    <solid android:color="#9999" /> <!-- Darker red color (change as needed) -->
+
+    <!-- Add rounded corners -->
+    <corners android:radius="20dp" /> <!-- Adjust the radius as needed for rounder or less rounded corners -->
+
+    <!-- Optionally, you can add a border with a stroke color -->
+    <stroke
+        android:width="2dp"
+        android:color="#CCCCCC" /> <!-- Change the border color as needed -->
+</shape>

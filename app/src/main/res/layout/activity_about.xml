@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#00FF00"
+        android:elevation="4dp"
+        android:theme="@style/ThemeOverlay.AppCompat.ActionBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="About Us" />
+
+    <!-- Your existing content layout here -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:background="@color/black"
+        android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/round_corner3"
+        android:backgroundTint="@color/white"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content"
+            android:background="@drawable/header_style"
+            android:backgroundTint="@color/green">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="About Us"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="10dp"
+                android:layout_margin="10dp"
+                android:fontFamily="sans-serif"
+                android:text="In this Section User learn about our Vision and Mission, Future Goals, our Story, target Audience, Support and Contact Information in regards with Android application."
+                android:textColor="#FFFFFF"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vision"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:textColor="@color/black"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif"
+            android:text="At Teilen IT, our vision is to become a leading platform for computer education, empowering learners worldwide with knowledge and skills in the rapidly evolving field of technology."
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mission"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Our mission is to provide a diverse range of high-quality and accessible computer education resources. We aim to foster a vibrant community of learners and educators, encouraging collaboration and knowledge sharing."
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Core Values"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="1. Innovation - Embracing creativity and staying at the forefront of technology."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="2. Inclusivity - Creating an environment where everyone can learn and grow."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="3. Collaboration - Encouraging teamwork and cooperation among learners."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="4. Continuous Learning - Promoting lifelong learning and skill development."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Educational Philosophy"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="At Teilen IT, we believe in a hands-on and practical approach to learning. Our educational philosophy revolves around providing real-world projects, interactive lessons, and engaging activities to help learners grasp complex concepts effectively."
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Target Audience"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Our platform is designed to cater to learners of all levels, including students, professionals, and beginners, who are interested in exploring the fascinating world of computer science and technology."
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Community Engagement"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Community is at the heart of Teilen IT. We encourage our users to actively participate in discussions, share their knowledge, and learn from others. Together, we can collectively enrich the learning experience."
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Achievements and Impact"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Over the years, Teilen IT has reached significant milestones in providing valuable education to thousands of learners. Our success stories are a testament to the positive impact we have had on the lives and careers of our users."
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Future Goals"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="We are committed to continuously improving and expanding our offerings. In the future, we plan to introduce new courses, expand our community, and leverage emerging technologies to enhance the learning experience."
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Support and Contact Information"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="For any inquiries or assistance, our dedicated support team is here to help. You can reach us at support@teilenit.com or through our contact form."
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Thank you for visiting our website. We hope you find it useful and enjoy your time exploring the content we have to offer. If you have any questions or need assistance, feel free to reach out to us."
+            android:textSize="16sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Our Story"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/green" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Welcome to Teilen IT our computer educational platform, where knowledge meets innovation!"
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Our journey began with a passion for technology and a vision to make learning accessible to everyone. What started as a small initiative has grown into a dynamic hub for computer enthusiasts, learners, and professionals alike."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Over the years, we've evolved alongside the rapid advancements in the tech industry. Our commitment to providing high-quality, up-to-date content has been the driving force behind our success. We've taken pride in adapting our courses and resources to meet the evolving demands of the digital landscape."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Through countless hours of dedication, collaboration, and feedback from our valued community, we've expanded our offerings to cover a wide range of topics, from programming languages and web development to data science and cybersecurity."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="As we look back at our journey, we're humbled by the achievements of our learners and the impact they've made in the tech world. Our story wouldn't be complete without the unwavering support of our dedicated team and the passion of every individual who has embraced the joy of learning with us."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="Thank you for being a part of our story. Together, we're shaping the future of tech education, one line of code at a time."
+            android:textSize="16sp"
+            android:padding="2dp"
+            android:layout_margin="10dp"
+            android:fontFamily="sans-serif" />
+    </LinearLayout>
+</ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

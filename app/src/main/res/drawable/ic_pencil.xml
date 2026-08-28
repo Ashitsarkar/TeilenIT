@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0">
+
+    <!-- Pencil body -->
+    <path
+        android:fillColor="#FF00FF"
+        android:pathData="M18.4,4.6l1.6,1.6l-11.5,11.5l-5.3,1.5l1.5,-5.3l11.5,-11.5zM19,3l2,2l-7,-7zM5.5,15l-0.8,2.8l2.8,-0.8l10.3,-10.3l-2.0,-2.0l-10.3,10.3zM16.1,6.5l"/>
+
+    <!-- Three straight lines inside pencil -->
+    <path
+        android:strokeColor="#FF0000"
+        android:strokeWidth="0.1"
+        android:pathData="M6,15.5l10,-10M6,16.5l10.5,-10.5M7,16.5l10,-10"/>
+</vector>
